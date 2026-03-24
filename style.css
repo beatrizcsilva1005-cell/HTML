@@ -1,0 +1,35 @@
+body {
+    text-align: center;
+    font-family: arial, sans-serif;
+    background-color: #ffe6f0;
+    margin: 0;
+    padding: 20px;
+}
+h1 {
+    color: #ff4d88;
+    margin-bottom: 20px;
+}
+.mensagem {
+max-width: 600px;
+margin: auto;
+}
+p {
+    font-size: 18px;
+    color: #333;
+    margin: 15px 0;
+    line-height: 1.6;
+}
+/*botão*/
+button {
+    margin-top: 30px;
+    padding: 12px 20px;
+    border: none;
+    background-color: #ff4d88;
+    color: white;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #ff1a66;
+}
